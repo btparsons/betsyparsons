@@ -79,6 +79,4 @@ No jargon. No pressure. Just honest recommendations about what makes sense for w
 [![Email](https://img.shields.io/badge/Email-parsons%40tristacks.com-FF695C?style=for-the-badge)](mailto:parsons@tristacks.com)
 [![Telegram](https://img.shields.io/badge/Telegram-%40betsyparsons-104560?style=for-the-badge&logo=telegram)](https://t.me/betsyparsons)
 
----
-
-*Save Hours, Work Smarter.*
+![Footer](https://img.shields.io/badge/Save%20Hours%2C%20Work%20Smarter-TriStacks-61E5D8?style=for-the-badge&labelColor=FF695C)
